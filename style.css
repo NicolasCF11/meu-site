@@ -8,3 +8,9 @@ body {
 h1 {
     color: #2563eb;
 }
+
+img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+}
